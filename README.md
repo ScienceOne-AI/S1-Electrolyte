@@ -35,7 +35,7 @@ The inverse model's reported software versions are listed in [inverse/docs/ENVIR
 
 ## 📦 Pretrained Models
 
-Final inference weights are distributed as GitHub Release assets. Download the groups you need from the repository root:
+Final inference weights are distributed as [GitHub Release assets](https://github.com/ScienceOne-AI/S1-Electrolyte/releases/tag/v1.0.0). Download the groups you need from the repository root:
 
 ```bash
 python scripts/download_checkpoints.py --group forward
@@ -43,6 +43,8 @@ python scripts/download_checkpoints.py --group inverse-support --group inverse-t
 # Include Dense-ID and all Table 2 variants:
 python scripts/download_checkpoints.py --all
 ```
+
+If your network cannot reach the GitHub download page, add `--via-api` to use GitHub's public asset API. Both routes work without a token and verify the same SHA-256 checksums.
 
 The release contains **49 checkpoints**: two TIDE-family predictors, 24 inverse generators (four methods × two benchmarks × three seeds), 18 ablation generators, and five inverse support models. Downloads and extracted files are verified against SHA-256 manifests. See [checkpoint inventory and file locations](docs/CHECKPOINTS.md).
 

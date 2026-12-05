@@ -34,10 +34,12 @@ def main():
     parser.add_argument("--all", action="store_true")
     parser.add_argument("--verify-only", action="store_true")
     parser.add_argument("--asset-dir", type=Path, help="Use previously downloaded ZIP files")
+    parser.add_argument("--via-api", action="store_true", help="Use GitHub's public asset API; no token required")
     args = parser.parse_args()
     selected = list(groups) if args.all else args.group
     if not selected:
         parser.error("choose --group or --all")
+    api_assets = None
     for name in dict.fromkeys(selected):
         group = groups[name]
         files = group["files"]
@@ -51,8 +53,28 @@ def main():
             if args.asset_dir:
                 shutil.copyfile(args.asset_dir / group["asset"], archive)
             else:
-                print(f"Downloading {group['url']}", flush=True)
-                request = urllib.request.Request(group["url"], headers={"User-Agent": "S1-Electrolyte"})
+                download_url = group["url"]
+                headers = {"User-Agent": "S1-Electrolyte"}
+                if args.via_api:
+                    if api_assets is None:
+                        release_url = (
+                            "https://api.github.com/repos/ScienceOne-AI/S1-Electrolyte/releases/tags/"
+                            + manifest["tag"]
+                        )
+                        request = urllib.request.Request(release_url, headers=headers)
+                        with urllib.request.urlopen(request, timeout=120) as response:
+                            release = json.load(response)
+                        api_assets = {item["name"]: item for item in release["assets"]}
+                    asset = api_assets[group["asset"]]
+                    if asset["size"] != group["bytes"]:
+                        raise SystemExit(f"release asset size mismatch: {group['asset']}")
+                    download_url = asset["url"]
+                    prefix = "https://api.github.com/repos/ScienceOne-AI/S1-Electrolyte/releases/assets/"
+                    if not download_url.startswith(prefix) or not download_url[len(prefix):].isdigit():
+                        raise SystemExit("unexpected GitHub asset API URL")
+                    headers["Accept"] = "application/octet-stream"
+                print(f"Downloading {group['asset']}" + (" via GitHub public API" if args.via_api else ""), flush=True)
+                request = urllib.request.Request(download_url, headers=headers)
                 with urllib.request.urlopen(request, timeout=120) as response, archive.open("wb") as output:
                     shutil.copyfileobj(response, output)
             if not verify(archive, group):
