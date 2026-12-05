@@ -1,0 +1,6 @@
+torch
+numpy
+rdkit
+MDAnalysis>=2.6
+tqdm
+pandas

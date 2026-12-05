@@ -1,0 +1,8 @@
+json_path: "data/200data_prediction/data.json"
+save_dir: "data/200data_prediction"
+
+data_cls: FormulaData
+key_map:
+  concentration: salt_molar_ratio
+  temperature: temperature
+

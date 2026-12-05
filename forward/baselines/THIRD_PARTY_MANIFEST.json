@@ -1,0 +1,36 @@
+{
+  "snapshot_date": "2026-07-30",
+  "policy": "Source-only snapshots; datasets, checkpoints, embeddings, results, caches, archives, nested VCS metadata, and developer-local absolute paths are excluded.",
+  "packages": {
+    "fgcn": {
+      "source": "SMI-TED-IC FGCN_optimized directory",
+      "upstream_url": null,
+      "license": "not found in supplied snapshot; verify before redistribution",
+      "tree_sha256": "f0baa33bd707bd7f3fdfd1b581b49162ebd8468cc5d4ed2a333b575bdde3954f"
+    },
+    "molsets": {
+      "source": "https://github.com/Henrium/MolSets",
+      "upstream_url": "https://github.com/Henrium/MolSets",
+      "license": "MIT",
+      "tree_sha256": "54bd1f00d083afa09c12a5193f11115dc6b276f77d1d5e865f3f0b7b9d54d1a3"
+    },
+    "smi_ted": {
+      "source": "SMI-TED-IC release snapshot; README points to https://github.com/IBM/materials",
+      "upstream_url": "https://github.com/IBM/materials",
+      "license": "not found in supplied snapshot; verify before redistribution",
+      "tree_sha256": "88cda6566a8ae396f7fa57ce2969e486c2f57a5f49628cbaf6db225039a6eef3"
+    },
+    "geomix": {
+      "source": "https://github.com/GLAD-RUC/GeoMix",
+      "upstream_url": "https://github.com/GLAD-RUC/GeoMix",
+      "license": "MIT",
+      "tree_sha256": "0f609ca5163268543d81e44da2e31f185c63d1f7bd5decf850b1036e40348cf6"
+    },
+    "bamboo": {
+      "source": "Bamboo-Mixer public source snapshot",
+      "upstream_url": "https://huggingface.co/ByteDance-Seed/bamboo_mixer",
+      "license": "Apache-2.0",
+      "tree_sha256": "9602688eb3d31e497a9de0241071a3b4e53d02705385d08281d83f4bed9fe7a5"
+    }
+  }
+}

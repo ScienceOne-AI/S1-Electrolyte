@@ -1,0 +1,19 @@
+{
+  "main": [
+    {"name": "gnn_sa_none", "method": "none", "backbone": "gnn_sa"},
+    {"name": "gnn_sa_tide", "method": "tide", "backbone": "gnn_sa"},
+    {"name": "gnn_sa_tide_hms", "method": "tide_hms", "backbone": "gnn_sa"}
+  ],
+  "backbone_ablation": [
+    {"backbone": "morgan_ws", "methods": ["none", "tide"]},
+    {"backbone": "morgan_sa", "methods": ["none", "tide", "tide_hms"]},
+    {"backbone": "gnn_ws", "methods": ["none", "tide"]},
+    {"backbone": "gnn_sa", "methods": ["none", "tide", "tide_hms"]}
+  ],
+  "scale_ablation": {
+    "backbone": "gnn_sa",
+    "methods": ["tide", "tide_hms"],
+    "excluded_targets": ["atom", "functional_group", "molecule", "formula"]
+  },
+  "external_baselines": ["fgcn", "molsets", "smi_ted_ft", "geomix", "bamboo"]
+}

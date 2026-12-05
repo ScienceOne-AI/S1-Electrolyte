@@ -1,0 +1,80 @@
+density:
+  type: zscore
+  mean: 1.2416929742770169
+  std: 0.1580126175398616
+  transform: zscore
+  count: 29737
+dielectric_constant:
+  type: log1p_zscore
+  mean: 2.588777710767945
+  std: 0.6499103109851156
+  transform: log1p_zscore
+  count: 29737
+viscosity:
+  type: log1p_zscore
+  mean: 1.7695843649157743
+  std: 1.2554025929787906
+  transform: log1p_zscore
+  count: 29737
+diffusion_coefficient:
+  type: log10_zscore
+  mean: -9.77657557058354
+  std: 0.5853969528192366
+  transform: log10_zscore
+  count: 29737
+conductivity:
+  type: log1p_zscore
+  mean: 1.834178051452175
+  std: 0.8587341635290905
+  transform: log1p_zscore
+  count: 29737
+binding_energy:
+  type: zscore
+  transform: zscore
+  mean: 0.0
+  std: 1.0
+  count: 0
+  disabled: true
+  dummy_value: 0.0
+temperature:
+  type: zscore
+  transform: zscore
+  mean: 0.7872854861595819
+  std: 0.04087997499153772
+  count: 29737
+temperature_celsius:
+  type: zscore
+  transform: zscore
+  mean: 20.625579160448027
+  std: 15.254362668092298
+  count: 29737
+temperature_kelvin:
+  type: zscore
+  transform: zscore
+  mean: 293.77557916044805
+  std: 15.254362668092298
+  count: 29737
+inverse_temperature:
+  type: zscore
+  transform: zscore
+  mean: 0.0034132305719623006
+  std: 0.00017881725960219248
+  count: 29737
+concentration:
+  type: zscore
+  transform: zscore
+  mean: 0.5857449876532747
+  std: 0.15993551858849644
+  count: 29737
+log_concentration:
+  type: zscore
+  transform: zscore
+  mean: -0.5772817026590966
+  std: 0.30229410299584347
+  count: 29737
+concentration_over_temperature:
+  type: zscore
+  transform: zscore
+  mean: 0.002000500078014959
+  std: 0.0005618077648469065
+  count: 29737

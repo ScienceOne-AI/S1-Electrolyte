@@ -1,0 +1,21 @@
+[
+  {
+    "system": "case_example",
+    "temperature_K": 298.15,
+    "solvents": [
+      {"name": "EC", "smiles": "O=C1OCCO1", "solv_ratio": 0.5},
+      {"name": "DMC", "smiles": "COC(=O)OC", "solv_ratio": 0.5}
+    ],
+    "salts": [
+      {"name": "LiPF6", "smiles": "[Li+].F[P-](F)(F)(F)(F)F", "salt_ratio": 1.0}
+    ],
+    "computed_properties": {
+      "density_g_cm3": 1.2,
+      "dielectric_constant": 42.0,
+      "viscosity_greenkubo_mpas": 3.0,
+      "self_diff_coefficients_m2_s": 2.27e-11,
+      "conductivity_ne_mS_cm": 8.5,
+      "salt_molar_molality_mol_kg": 1.0
+    }
+  }
+]

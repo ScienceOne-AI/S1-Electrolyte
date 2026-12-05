@@ -1,0 +1,17 @@
+optimizer: {name: Adam, learning_rate: 0.0001}
+gradient_clip: 1.0
+split_seed: 42
+training_seeds: [1, 2, 42]
+train_validation_fraction: [0.9, 0.1]
+scheduler: {name: ReduceLROnPlateau, factor: 0.5, patience: 8}
+early_stopping: {patience: 80, min_delta: 0.000001}
+max_epochs: {tc_gem: 1000, fm_tc: 1000, ddpm_tc: 1000, cvae_tc: 400}
+global_batch_size: {tc_gem: 256, fm_tc: 256, ddpm_tc: 1024, cvae_tc: 256}
+loss:
+  flow: {name: SmoothL1, beta: 0.5}
+  timestep_distribution: {uniform_probability: 0.5, logit_normal_probability: 0.5, mu: 0.0, sigma: 1.0}
+  endpoint_surrogate:
+    time_weight: "4*t*(1-t)"
+    dense_id_multiplier: 0.02260723045784652
+    tc_ood_multiplier: 0.02040312240513269
+generation: {seed: 0, candidates_per_target: 50}

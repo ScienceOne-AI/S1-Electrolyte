@@ -1,0 +1,27 @@
+{
+  "density": {
+    "type": "zscore",
+    "mean": 1.2388880252838135,
+    "std": 0.1158524826169014
+  },
+  "dielectric_constant": {
+    "type": "log1p_zscore",
+    "mean": 2.964073657989502,
+    "std": 0.6596877574920654
+  },
+  "viscosity": {
+    "type": "log1p_zscore",
+    "mean": 1.5540850162506104,
+    "std": 1.1339484453201294
+  },
+  "diffusion_coefficient": {
+    "type": "log10_zscore",
+    "mean": -9.63514232635498,
+    "std": 0.575606107711792
+  },
+  "conductivity": {
+    "type": "log1p_zscore",
+    "mean": 1.9998788833618164,
+    "std": 0.8157526850700378
+  }
+}

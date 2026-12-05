@@ -1,0 +1,22 @@
+seed: 20260610
+records: 70000
+solvents_observed: 66
+solvents_in_decoder_vocabulary: 67
+salts: 9
+max_solvents: 6
+temperature_celsius: [-40.0, 80.0]
+molality_mol_per_kg_solvent: [0.10, 1.00]
+minimum_solvent_fraction: 0.02
+dirichlet_alpha: 1.5
+construction_counts:
+  enumerated_unary: 594
+  enumerated_binary: 19305
+  stratified_three_to_six: 12000
+  random_fill: 11501
+  private_real_anchor: 4200
+  temperature_sweep: 8400
+  molality_sweep: 8400
+  coupled_extreme: 5600
+private_data:
+  released: false
+  anchor_input_required_for_exact_regeneration: true

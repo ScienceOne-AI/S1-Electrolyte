@@ -1,0 +1,20 @@
+[
+  {
+    "solvents": [
+      {
+        "name": "dimethyl carbonate",
+        "smiles": "COC(=O)OC",
+        "molar_ratio": 1.0
+      }
+    ],
+    "salts": [
+      {
+        "name": "lithium hexafluorophosphate",
+        "smiles": "F[P-](F)(F)(F)(F)F",
+        "molar_ratio": 1.0
+      }
+    ],
+    "temperature_celsius": 25.0,
+    "concentration": 0.5
+  }
+]

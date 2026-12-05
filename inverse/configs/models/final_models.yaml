@@ -1,0 +1,47 @@
+condition_fields:
+  - density
+  - dielectric_constant
+  - viscosity
+  - diffusion_coefficient
+  - conductivity
+  - temperature
+  - concentration
+representation:
+  latent_dim: 128
+  solvent_latent_dim: 96
+  salt_latent_dim: 32
+  solvent_vocabulary: 67
+  salt_vocabulary: 9
+  max_solvents: 6
+tc_gem:
+  width: 384
+  depth: 8
+  expansion: 2
+  time_embedding_dim: 128
+  condition_hidden_dim: 192
+  dropout: 0.05
+  condition_dropout: 0.02
+  time_scale: 1000.0
+  ema_decay: 0.999
+  sampling: {solver: heun, steps: 100, nfe: 200, guidance: false}
+fm_tc:
+  model_dim: 256
+  depth: 8
+  heads: 8
+  mlp_dim: 1024
+  dropout: 0.05
+  sampling: {solver: heun, steps: 100, nfe: 200}
+ddpm_tc:
+  base_width: 64
+  multipliers: [1, 2, 4, 8]
+  attention_heads: 4
+  attention_head_dim: 16
+  timesteps: 1000
+  beta_schedule: cosine
+cvae_tc:
+  stochastic_dim: 64
+  width: 384
+  depth: 2
+  dropout: 0.05
+  kl_weight: 0.01
+  kl_warmup_fraction: 0.30

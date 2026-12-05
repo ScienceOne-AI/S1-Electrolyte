@@ -1,0 +1,295 @@
+{
+  "tag": "v1.0.0",
+  "groups": [
+    {
+      "name": "forward",
+      "asset": "s1-electrolyte-forward-v1.0.0.zip",
+      "url": "https://github.com/ScienceOne-AI/S1-Electrolyte/releases/download/v1.0.0/s1-electrolyte-forward-v1.0.0.zip",
+      "bytes": 7164900,
+      "sha256": "cfd5e5e389c7f00a77e8fbc8e25ff73320904cd86ae7697384396672a11a37fa",
+      "files": [
+        {
+          "path": "forward/checkpoints/models.pt",
+          "bytes": 4735027,
+          "sha256": "b0fd31e41648f2021babf30cf662b433cf4819d4253f460127fa2f40e8454341"
+        },
+        {
+          "path": "forward/checkpoints/tide/models.pt",
+          "bytes": 3118378,
+          "sha256": "2635c2aa0f1f2deebd8ea0bf0723e05cc97cccab5d8477aa5ae50f551b2793fb"
+        }
+      ]
+    },
+    {
+      "name": "inverse-support",
+      "asset": "s1-electrolyte-inverse-support-v1.0.0.zip",
+      "url": "https://github.com/ScienceOne-AI/S1-Electrolyte/releases/download/v1.0.0/s1-electrolyte-inverse-support-v1.0.0.zip",
+      "bytes": 47311914,
+      "sha256": "192f860b1450089c945f6f1509a57bf16ac7699d91652ee3c56f9e899328ed94",
+      "files": [
+        {
+          "path": "inverse/checkpoints/decoder.pt",
+          "bytes": 19480820,
+          "sha256": "6cb2107b7704605fc26191ba8f6de1132fc4683833c106ca69f89716823a0fca"
+        },
+        {
+          "path": "inverse/checkpoints/encoder.pt",
+          "bytes": 7625960,
+          "sha256": "fc1d3fd1337c59e067ed0ea012f271a75a7dd0292079df2b48f1f5f859e74e36"
+        },
+        {
+          "path": "inverse/checkpoints/forward_evaluator.pt",
+          "bytes": 4734962,
+          "sha256": "cdca6a9293ee3700dfb110349498788db35ed06a558ca40c0fd97adea5449eb7"
+        },
+        {
+          "path": "inverse/checkpoints/surrogate_dense_id.pt",
+          "bytes": 9690834,
+          "sha256": "9db5d005265d050933d6fb918dcd9256b47c51307c812c4119755a2548ca4fa4"
+        },
+        {
+          "path": "inverse/checkpoints/surrogate_tc_ood.pt",
+          "bytes": 9690758,
+          "sha256": "28e90d3a8a56929087d83ecd3297cc33ba0107d12a7b8678036d73e7c1e907ea"
+        }
+      ]
+    },
+    {
+      "name": "inverse-dense-id",
+      "asset": "s1-electrolyte-inverse-dense-id-v1.0.0.zip",
+      "url": "https://github.com/ScienceOne-AI/S1-Electrolyte/releases/download/v1.0.0/s1-electrolyte-inverse-dense-id-v1.0.0.zip",
+      "bytes": 342876289,
+      "sha256": "73b6d7b25b36d1b094fdda15b7e192eaf91c3ba6b19543813ceedc3dc75e7934",
+      "files": [
+        {
+          "path": "inverse/checkpoints/models/dense_id/cvae_tc_seed1.pt",
+          "bytes": 2705456,
+          "sha256": "4a596d0ef190277c114a02ac033110993e3d9d9da4b4a537661b277a3e725101"
+        },
+        {
+          "path": "inverse/checkpoints/models/dense_id/cvae_tc_seed2.pt",
+          "bytes": 2705456,
+          "sha256": "2126b2d3019140776959ba81d233280195bd66d575cf5d331f0d9856587f2e87"
+        },
+        {
+          "path": "inverse/checkpoints/models/dense_id/cvae_tc_seed42.pt",
+          "bytes": 2705482,
+          "sha256": "bd75d387f16840f7e7aa04e11e7bcd0de64d14c19bcd429db9c3d84c1184ecc8"
+        },
+        {
+          "path": "inverse/checkpoints/models/dense_id/ddpm_tc_seed1.pt",
+          "bytes": 67493458,
+          "sha256": "0a2b7eb11efaa809db2f04f5094829ac4810848551d7db44b20c5889a58e6530"
+        },
+        {
+          "path": "inverse/checkpoints/models/dense_id/ddpm_tc_seed2.pt",
+          "bytes": 67493458,
+          "sha256": "60723aa1ecd91b5cfa5152817806abd94984b820ac70af353a9fd40da3958e5c"
+        },
+        {
+          "path": "inverse/checkpoints/models/dense_id/ddpm_tc_seed42.pt",
+          "bytes": 67493704,
+          "sha256": "349599353d02c7e55fe917a248151769310209800b339c6b15f1c18ecd64ad2f"
+        },
+        {
+          "path": "inverse/checkpoints/models/dense_id/fm_tc_seed1.pt",
+          "bytes": 26258600,
+          "sha256": "f0c824242ee5b52e114b2912d89c83bb0e74fa7bb8d82b41c4339eb1399623c8"
+        },
+        {
+          "path": "inverse/checkpoints/models/dense_id/fm_tc_seed2.pt",
+          "bytes": 26258600,
+          "sha256": "14ecb5b0e439f3d237185fead8e72b0dacebcadf7b83feadf290ef4abae3db23"
+        },
+        {
+          "path": "inverse/checkpoints/models/dense_id/fm_tc_seed42.pt",
+          "bytes": 26258719,
+          "sha256": "e3290326b31c1aa764839e53d4ece06b79e89717dc78cb343450d9179458f2e0"
+        },
+        {
+          "path": "inverse/checkpoints/models/dense_id/tc_gem_seed1.pt",
+          "bytes": 27202104,
+          "sha256": "43407edec0fae5209d7ce5dc247185e0ff036c5217e229aebf350006686fa2eb"
+        },
+        {
+          "path": "inverse/checkpoints/models/dense_id/tc_gem_seed2.pt",
+          "bytes": 27202104,
+          "sha256": "a41d98297ecfa54567c2e2243dcc2e4bfafaefd97984d673973e11185e020183"
+        },
+        {
+          "path": "inverse/checkpoints/models/dense_id/tc_gem_seed42.pt",
+          "bytes": 27202210,
+          "sha256": "6f52bd279420faf01b092300a962a89026b648a426f0fed3e33c175902c0e6cd"
+        }
+      ]
+    },
+    {
+      "name": "inverse-tc-ood",
+      "asset": "s1-electrolyte-inverse-tc-ood-v1.0.0.zip",
+      "url": "https://github.com/ScienceOne-AI/S1-Electrolyte/releases/download/v1.0.0/s1-electrolyte-inverse-tc-ood-v1.0.0.zip",
+      "bytes": 342812130,
+      "sha256": "75c207b27265619eccd027ed3ab23312f049503ff064639d13e3e8477fcabb7e",
+      "files": [
+        {
+          "path": "inverse/checkpoints/models/tc_ood/cvae_tc_seed1.pt",
+          "bytes": 2705456,
+          "sha256": "1c5f8765e6a7a53587a2ae6f66e869534ce9f434589450f755ee04f5e09c970c"
+        },
+        {
+          "path": "inverse/checkpoints/models/tc_ood/cvae_tc_seed2.pt",
+          "bytes": 2705456,
+          "sha256": "ebd720252408a79cde232bea5b101bd5e8bc7605a95e5535e57732415c680fd8"
+        },
+        {
+          "path": "inverse/checkpoints/models/tc_ood/cvae_tc_seed42.pt",
+          "bytes": 2705482,
+          "sha256": "f1d24129dd7db2cfe626f74ce491bbd4239aa9d7de9bba4960947be521979f12"
+        },
+        {
+          "path": "inverse/checkpoints/models/tc_ood/ddpm_tc_seed1.pt",
+          "bytes": 67493458,
+          "sha256": "bbb76eccf0448e7036450e97fe927676dffb3e6a95237a7684637bc7fff3bb07"
+        },
+        {
+          "path": "inverse/checkpoints/models/tc_ood/ddpm_tc_seed2.pt",
+          "bytes": 67493458,
+          "sha256": "110fdaee16afe262490ebf5699d30df8e8ec470c07e3d6557bb80d6802878bbb"
+        },
+        {
+          "path": "inverse/checkpoints/models/tc_ood/ddpm_tc_seed42.pt",
+          "bytes": 67493704,
+          "sha256": "461f76393ccb40e5cbbfa0a42e70426091525afdef78dd730d72941531c7fa8b"
+        },
+        {
+          "path": "inverse/checkpoints/models/tc_ood/fm_tc_seed1.pt",
+          "bytes": 26258600,
+          "sha256": "0818822f6ac96f8dc12483f2574e96466e0269717d882cb808b59f744cb650e8"
+        },
+        {
+          "path": "inverse/checkpoints/models/tc_ood/fm_tc_seed2.pt",
+          "bytes": 26258600,
+          "sha256": "8058b81e3cfc57ce08f250a872879e60fe4927b1d98847cd702b5386c4c47aab"
+        },
+        {
+          "path": "inverse/checkpoints/models/tc_ood/fm_tc_seed42.pt",
+          "bytes": 26258719,
+          "sha256": "1890ce0982931bb955b859a642a130e57c95526e8e9f2993b9ddfa35d7e96823"
+        },
+        {
+          "path": "inverse/checkpoints/models/tc_ood/tc_gem_seed1.pt",
+          "bytes": 27202104,
+          "sha256": "4f414e4d77993a3608484f6f7351c36aa89be83212e2da5c29e9ff84216d502a"
+        },
+        {
+          "path": "inverse/checkpoints/models/tc_ood/tc_gem_seed2.pt",
+          "bytes": 27202104,
+          "sha256": "892f5360482b243ce6794ab2aaae8c551fd5b004cbd2938b7b18474e34005ec5"
+        },
+        {
+          "path": "inverse/checkpoints/models/tc_ood/tc_gem_seed42.pt",
+          "bytes": 27202210,
+          "sha256": "2083bd14ee6046305043c4de495ad8419067efaddb1e5bc8bfce5a15acd40363"
+        }
+      ]
+    },
+    {
+      "name": "inverse-ablations",
+      "asset": "s1-electrolyte-inverse-ablations-v1.0.0.zip",
+      "url": "https://github.com/ScienceOne-AI/S1-Electrolyte/releases/download/v1.0.0/s1-electrolyte-inverse-ablations-v1.0.0.zip",
+      "bytes": 447598566,
+      "sha256": "69921cd74230fe34f6e9c048c747ac40c04f3b001f17a1ce3e17331a7e94098c",
+      "files": [
+        {
+          "path": "inverse/checkpoints/ablations/dense_id/no_backbone_seed1.pt",
+          "bytes": 26267690,
+          "sha256": "93c73c8a8d0b2bac9f01625684478b38acd26f311cb6a6c8bac35dc63c8ad281"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/dense_id/no_backbone_seed2.pt",
+          "bytes": 26267690,
+          "sha256": "ad879966ba2811687d2078336a3fac191805b137bdf529b9d791ee554d36525b"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/dense_id/no_backbone_seed42.pt",
+          "bytes": 26267816,
+          "sha256": "ee480c877fb1788a31deaeaf63795cb4ef5bf09ee2477d49a4afcff59e74dccd"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/dense_id/no_endpoint_seed1.pt",
+          "bytes": 27202506,
+          "sha256": "8886b8e6630406a40853b370013626ca4ccd727d129687545460d246349fc652"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/dense_id/no_endpoint_seed2.pt",
+          "bytes": 27202506,
+          "sha256": "3bde92bf5874452fc76c2c419b7033647cbdfcfa1eaffa2903db1fd2d644a50a"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/dense_id/no_endpoint_seed42.pt",
+          "bytes": 27202612,
+          "sha256": "51689518c0809e67a1798134a7609ab8ff40ed11bfac53dff9bf180eb4c2292f"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/dense_id/no_timestep_seed1.pt",
+          "bytes": 27202506,
+          "sha256": "444cb682de524efefc0a810403215c18f78785f57132f941f07ceaf570c1fd6a"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/dense_id/no_timestep_seed2.pt",
+          "bytes": 27202506,
+          "sha256": "5101668a62740adca7caeea8d4ed681b5e658ad879ad3999867073c2b1d3296d"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/dense_id/no_timestep_seed42.pt",
+          "bytes": 27202612,
+          "sha256": "ebe73e483d47803c34f82270fcbfbc9105087c79e8adbd80f72dc02ad59b9e83"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/tc_ood/no_backbone_seed1.pt",
+          "bytes": 26267690,
+          "sha256": "ad947be9e887d1ae6d1b8c1175352eed015ca2a0957ba5b85d1ebc7fddf10da0"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/tc_ood/no_backbone_seed2.pt",
+          "bytes": 26267690,
+          "sha256": "4aae23691a8a15e28048b5bee36c1ceb3e2dffd448436c05478c247ac043867b"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/tc_ood/no_backbone_seed42.pt",
+          "bytes": 26267816,
+          "sha256": "7119a36d8cb67d0d162c3e295b92dcb2e5e2b5e4ca035c0b618ff4b267e1adb2"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/tc_ood/no_endpoint_seed1.pt",
+          "bytes": 27202506,
+          "sha256": "a7ca447b55b548a231cca476557fb06a935ec7fb386f42c2a6f1b89482fee5bd"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/tc_ood/no_endpoint_seed2.pt",
+          "bytes": 27202506,
+          "sha256": "c309a61fab3a03d115d95cfc2fa9ba8df9e0009b6db5df4b557a3bbc6a43fff5"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/tc_ood/no_endpoint_seed42.pt",
+          "bytes": 27202612,
+          "sha256": "a125d70c9c28dd1cc448f856cf329d4ecc317a0cba66d90cf6579f692e693582"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/tc_ood/no_timestep_seed1.pt",
+          "bytes": 27202506,
+          "sha256": "40ea99782ed4ba922d0bd2f325d023a71b184a52fb08c2299dd05c0e2cae6ce1"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/tc_ood/no_timestep_seed2.pt",
+          "bytes": 27202506,
+          "sha256": "1acf2a9bc1087ed0a40ae0b1671163c32f4396a09aeac2b0d651d4b2d15da03a"
+        },
+        {
+          "path": "inverse/checkpoints/ablations/tc_ood/no_timestep_seed42.pt",
+          "bytes": 27202612,
+          "sha256": "5fdf5af71570351ea41c88e94b24daea142b3e0ba432f9c02dd054644a9d6e9b"
+        }
+      ]
+    }
+  ]
+}

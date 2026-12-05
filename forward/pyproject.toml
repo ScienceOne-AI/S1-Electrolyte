@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tide-electrolyte"
+version = "0.1.0"
+description = "TIDE and TIDE-HMS for trajectory-informed electrolyte property prediction"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "torch",
+  "numpy",
+  "rdkit",
+  "MDAnalysis>=2.6",
+  "tqdm",
+  "pandas"
+]
+
+
+[tool.setuptools]
+py-modules = ["formula_data", "metrics"]
+
+[tool.setuptools.packages.find]
+include = ["tide_hms*", "baselines*"]
